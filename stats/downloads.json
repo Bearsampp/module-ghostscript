@@ -3,12 +3,12 @@
   "owner": "Bearsampp",
   "repo": "module-ghostscript",
   "visibility": "public",
-  "generatedAt": "2026-12-08T10:29:02.731Z",
+  "generatedAt": "2026-12-09T10:36:55.691Z",
   "stats": {
     "total": 1858,
-    "day": 69,
-    "week": 76,
-    "month": 587
+    "day": 0,
+    "week": 75,
+    "month": 586
   },
   "partial": {
     "day": false,
@@ -17,9 +17,9 @@
   },
   "snapshots": {
     "windowDays": 180,
-    "count": 61,
+    "count": 62,
     "firstDate": "2026-10-07",
-    "lastDate": "2026-12-08",
+    "lastDate": "2026-12-09",
     "series": {
       "2026-10-07": 915,
       "2026-10-08": 915,
@@ -81,7 +81,8 @@
       "2026-12-05": 1784,
       "2026-12-06": 1786,
       "2026-12-07": 1789,
-      "2026-12-08": 1858
+      "2026-12-08": 1858,
+      "2026-12-09": 1858
     }
   },
   "profile": {
